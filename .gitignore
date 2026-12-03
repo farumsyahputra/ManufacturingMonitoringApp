@@ -1,0 +1,54 @@
+# Gradle & Android Build
+.gradle/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin & IDE (Android Studio / IntelliJ)
+.kotlin/
+.idea/
+*.iml
+*.hprof
+
+# Local Configuration & Signing Keys
+local.properties
+*.jks
+*.keystore
+
+# Sensitive Files & Secrets
+.env
+.env.*
+*.env
+secrets.properties
+google-services.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+
+# Android Package Binaries (Large Files)
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Python & Local SQLite Database
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
